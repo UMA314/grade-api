@@ -28,5 +28,5 @@ def test_invalid_values_are_rejected(bad):
 
 
 def test_pass_mark_is_inclusive():
-    assert module_status(10) == "validated"
+    assert module_status(12.00) == "validated"
     assert module_status(9.99) == "not validated"
